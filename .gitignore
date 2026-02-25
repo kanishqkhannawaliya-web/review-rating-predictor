@@ -1,0 +1,11 @@
+# Ignore dataset and local DB files
+Reviews.csv
+"food review"/database.sqlite
+*.sqlite
+
+# macOS
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
